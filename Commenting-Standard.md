@@ -1,4 +1,4 @@
-**Methods & Constructors**
+**Methods & Constructors**  
 Methods and constructors should be commented like the following:
 
 `/*`  
