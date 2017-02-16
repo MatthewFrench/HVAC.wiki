@@ -1,4 +1,4 @@
 **[[Home]]**
 
-**Naming Conventions & Formatting**
+**Coding Standards**
  * [[Commenting]]
