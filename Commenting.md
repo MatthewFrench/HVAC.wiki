@@ -2,17 +2,17 @@
 At the beginning of each class, there should be a multi-line comment block describing what the overall class is for:  
 
     /**  
-    *This class...  
+    * This class...  
     */  
 
 **Methods & Constructors**  
 Methods and constructors should be commented like the following:
 
-    /*  
-    Description of what the method does  
-
-    @param name: Description of the parameter (If there are any)  
-    @return value: Description of the return value (If there is one)  
+    /**  
+    * Description of what the method does  
+    *
+    * @param name: Description of the parameter (If there are any)  
+    * @return value: Description of the return value (If there is one)  
     */  
     function(tmp) {  
         // Some Code  
