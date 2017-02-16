@@ -21,3 +21,6 @@
         two: 2,  
         three: 3  
     };
+
+*If a closing bracket is followed by anything other than another closing bracket, add a space between the closing bracket and what follows. Otherwise, don't use a space.*  
+
