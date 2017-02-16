@@ -28,7 +28,15 @@ Operations within a method should be commented like the following:
         }  
     } 
 
-**Initializing Variables**  
+**Initializing Variables & Enumerations**  
 Variables should be commented like the following:  
 
     var temp = null; //Describe what the variable is used for  
+
+Enumerations should be commented like the following:  
+
+    var tempEnum = {  
+        one: 1,  
+        two: 2,  
+        three: 3  
+    };  
