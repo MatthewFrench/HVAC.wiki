@@ -1,11 +1,17 @@
-**Functions**  
-When creating functions, we want to be consistent in how it looks. Here is an example:  
+*Anything that uses brackets, keep the open bracket on the same line as the operation.*  
+
+**Functions**   
 
     function(tmp) {  
+        //do something
+    }  
+
+**For Loops & While Loops**  
+
         while(tmp) {  
             for (var i = 0; i < 5; i++) {  
                 //do something  
             }  
-        } 
-        return tmp;   
-    }  
+        }  
+
+**Enumerations**
