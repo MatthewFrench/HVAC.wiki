@@ -8,11 +8,11 @@
 
 **For Loops & While Loops**  
 
-        while(tmp) {  
-            for (var i = 0; i < 5; i++) {  
-                //do something  
-            }  
+    while(tmp) {  
+        for (var i = 0; i < 5; i++) {  
+            //do something  
         }  
+    }  
 
 **Enumerations**
 
@@ -24,3 +24,14 @@
 
 *If a closing bracket is followed by anything other than another closing bracket, add a space between the closing bracket and what follows. Otherwise, don't use a space.*  
 
+    function(tmp) { 
+        var count = 0;  
+ 
+        while(tmp) {  
+            for (var i = 0; i < 5; i++) {  
+                count += i; 
+            }  
+        }  
+
+        return count;  
+    }  
