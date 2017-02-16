@@ -11,8 +11,8 @@ Methods and constructors should be commented like the following:
         // Some Code  
     }  
 
-**Inside Methods Commentary**  
-Commenting on operations within a method should be like the following:  
+**Inside Method Commentary**  
+Operations within a method should be commented like the following:  
 
     function(tmp) {  
         //Describe what is going on below  
