@@ -11,7 +11,7 @@ Methods and constructors should be commented like the following:
         // Some Code  
     }  
 
-**Inside Method Commentary**  
+**Inside Method Operations**  
 Operations within a method should be commented like the following:  
 
     function(tmp) {  
@@ -20,3 +20,8 @@ Operations within a method should be commented like the following:
             tmp += i;  
         }  
     } 
+
+**Variables**  
+Variables should be commented like the following:  
+
+    var temp = null; //Describe what the variable is used for  
