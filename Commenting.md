@@ -28,7 +28,7 @@ Operations within a method should be commented like the following:
         }  
     } 
 
-**Variables**  
+**Initializing Variables**  
 Variables should be commented like the following:  
 
     var temp = null; //Describe what the variable is used for  
