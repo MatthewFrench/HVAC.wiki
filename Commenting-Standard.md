@@ -8,5 +8,5 @@ Methods and constructors should be commented like the following:
 `@return value: Description of the return value (If there is one)`  
 `*/`  
 `function(tmp) {`  
-`    //Some Code`  
+`    // Some Code`  
 `}`  
