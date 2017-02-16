@@ -1,3 +1,6 @@
+**Classes**  
+At the beginning of each class, there should be a multi-line comment block describing what the overall class is for.  
+
 **Methods & Constructors**  
 Methods and constructors should be commented like the following:
 
