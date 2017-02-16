@@ -1,7 +1,7 @@
 **Methods & Constructors**
 Methods and constructors should be commented like the following:
 
-`/*`
+`/* `
 `Description of what the method does`
 
 `@param name: Description of the parameter (If there are any)`
