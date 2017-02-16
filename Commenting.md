@@ -35,7 +35,7 @@ Variables should be commented like the following:
 
 Enumerations should be commented like the following:  
 
-    //Enumeration Description    
+    //Enumeration description    
     var tempEnum = {  
         one: 1,  
         two: 2,  
