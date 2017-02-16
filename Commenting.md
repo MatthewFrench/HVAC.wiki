@@ -1,8 +1,8 @@
 **Classes**  
 At the beginning of each class, there should be a multi-line comment block describing what the overall class is for:  
 
-    /*  
-    This class...  
+    /**  
+    *This class...  
     */  
 
 **Methods & Constructors**  
