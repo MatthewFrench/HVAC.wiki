@@ -6,5 +6,6 @@ When creating functions, we want to be consistent in how it looks. Here is an ex
             for (var i = 0; i < 5; i++) {  
                 //do something  
             }  
-        }  
+        } 
+        return tmp;   
     }  
