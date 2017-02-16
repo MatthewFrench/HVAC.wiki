@@ -22,7 +22,7 @@
         three: 3  
     };
 
-*If a closing bracket is followed by anything other than another closing bracket, add a space between the closing bracket and what follows. Otherwise, don't use a space.*  
+*If a closing bracket is followed by anything other than another closing bracket, add a space between the closing bracket and what follows. Otherwise, don't use a space. For example:*  
 
     function(tmp) { 
         var count = 0;  
