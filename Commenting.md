@@ -10,3 +10,13 @@ Methods and constructors should be commented like the following:
 `function(tmp) {`  
 `    // Some Code`  
 `}`  
+
+**Inside Methods Commentary**  
+Commenting on operations within a method should be like the following:  
+
+`function(tmp) {`  
+`    //Describe what is going on below`  
+`    for (var i = 0; i < 5; i++) {`  
+`        tmp += i;`  
+`    }`  
+`}` 
